@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEM-UK LTD | Inovasi Profesional & Teknis</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset & General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section with Background from Unsplash (Free to use) */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), 
+                        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            letter-spacing: -1px;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            color: #94a3b8;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #7dd3fc;
+            transform: translateY(-2px);
+        }
+
+        /* Services Section */
+        .section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #f1f5f9;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #38bdf8;
+            background: #24334a;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        /* Contact & Info Section */
+        .footer {
+            background: #020617;
+            padding: 60px 20px;
+            text-align: center;
+            border-top: 1px solid #1e293b;
+        }
+
+        .address {
+            color: #94a3b8;
+            font-style: normal;
+            margin-bottom: 20px;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            color: #475569;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>STEM-UK LTD</h1>
+            <p>Membentuk Masa Depan melalui Keunggulan Ilmiah dan Inovasi Teknis Terdepan di London.</p>
+            <a href="#about" class="btn">Pelajari Lebih Lanjut</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-title">
+            <h2>Layanan Kami</h2>
+            <p style="color: #94a3b8;">Dedikasi dalam bidang Profesional, Ilmiah, dan Teknik.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Konsultasi Teknis</h3>
+                <p>Memberikan solusi strategis untuk tantangan teknik yang kompleks di berbagai industri modern.</p>
+            </div>
+            <div class="card">
+                <h3>Riset Ilmiah</h3>
+                <p>Mengembangkan metodologi baru untuk memajukan batas-batas ilmu pengetahuan dan aplikasi praktisnya.</p>
+            </div>
+            <div class="card">
+                <h3>Inovasi STEM</h3>
+                <p>Mendukung ekosistem pendidikan dan industri melalui integrasi teknologi terbaru.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer class="footer">
+        <div class="section-title" style="margin-bottom: 20px;">
+            <h2 style="font-size: 1.5rem;">Hubungi Kami</h2>
+        </div>
+        <address class="address">
+            <strong>STEM-UK LTD</strong><br>
+            Flat 3, 20A Artillery Lane<br>
+            London, E1 7LS, United Kingdom<br>
+            Nomor Perusahaan: 17039846
+        </address>
+        <p class="copyright">&copy; 2026 STEM-UK LTD. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
